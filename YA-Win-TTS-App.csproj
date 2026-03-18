@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>YA-Win-TTS-App</AssemblyName>
+    <RootNamespace>YAWinTtsApp</RootNamespace>
+    <Product>YA-Win-TTS-App</Product>
+    <AssemblyTitle>YA-Win-TTS-App</AssemblyTitle>
+    <FileDescription>YA-Win-TTS-App</FileDescription>
+    <ApplicationIcon>Assets\PiperTalk.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.3.0" />
+  </ItemGroup>
+
+</Project>
